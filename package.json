@@ -1,0 +1,26 @@
+{
+  "name": "farm-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start -p 3001",
+    "swagger:assets": "cp -R node_modules/swagger-ui-dist/* public/swagger-ui/"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "swagger-ui-dist": "^5.32.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "@types/react": "19.2.14",
+    "typescript": "^5.9.3"
+  }
+}
